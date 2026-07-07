@@ -31,5 +31,6 @@ InferOpt = {path = ".."}
 GridGraphs = "0.10"
 InferOpt = "0.7.2"
 JuliaFormatter = "2"
+StatsBase = "0.34.12"
 Test = "1"
 UnicodePlots = "3.8.3"
